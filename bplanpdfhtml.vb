@@ -72,6 +72,7 @@ Module bplanpdfhtml
                     sb.AppendLine($"    <h1>Bebauungsplan </h1>")
                     sb.AppendLine($"    <h3>Gemarkung: {gemarkungName}</h3>")
                     sb.AppendLine($"    <p>B-Plan-Nr: {planName}: {name3}</p>")
+
                     Dim tabelle = BuildBebUeberlagerHtmlByPdf(bplandatatable, subDirName)
 
                     sb.AppendLine(tabelle)
@@ -386,6 +387,7 @@ Module bplanpdfhtml
             ("ueberlager", "Überlagert"),
             ("bemerkung", "Bemerkung"),
             ("ausgleich", "IstAusgleichsfläche"),
+            ("ebene", "Ebene (Ober/Unterlager)"),
             ("flaeche_qm", "Fläche qm")
         }
 
